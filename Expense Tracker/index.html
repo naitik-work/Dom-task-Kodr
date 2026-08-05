@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Expense Tracker</h1>
+
+      <input type="text" id="expenseName" placeholder="Expense Name" />
+
+      <input type="number" id="expenseAmount" placeholder="Amount" />
+
+      <input type="date" id="expenseDate" />
+
+      <button id="addExpense">Add Expense</button>
+
+      <hr />
+
+      <label for="monthFilter">Select Month</label>
+
+      <select id="monthFilter">
+        <option value="">All Months</option>
+
+        <option value="0">January</option>
+        <option value="1">February</option>
+        <option value="2">March</option>
+        <option value="3">April</option>
+        <option value="4">May</option>
+        <option value="5">June</option>
+        <option value="6">July</option>
+        <option value="7">August</option>
+        <option value="8">September</option>
+        <option value="9">October</option>
+        <option value="10">November</option>
+        <option value="11">December</option>
+      </select>
+
+      <h3>Total: ₹<span id="totalExpense">0</span></h3>
+
+      <div id="expenseList"></div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

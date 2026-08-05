@@ -1,0 +1,134 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: #0b0f14;
+  color: #e5e7eb;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 520px;
+  background: #11161d;
+  border: 1px solid #252c35;
+  border-radius: 12px;
+  padding: 30px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}
+
+h1 {
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  color: #f8fafc;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 14px;
+  background: #0d1117;
+  color: #e5e7eb;
+  border: 1px solid #303842;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+input:focus,
+select:focus {
+  border-color: #64748b;
+}
+
+input::placeholder {
+  color: #7c8591;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #e5e7eb;
+  color: #0b0f14;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+button:hover {
+  background: #ffffff;
+}
+
+hr {
+  border: none;
+  height: 1px;
+  background: #252c35;
+  margin: 25px 0;
+}
+
+label {
+  display: block;
+  color: #a8b1bd;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+
+h3 {
+  margin: 25px 0;
+  color: #f8fafc;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+#totalExpense {
+  color: #22c55e;
+  font-weight: 700;
+}
+
+#expenseList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.expense-item {
+  background: #0d1117;
+  border: 1px solid #252c35;
+  padding: 15px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.expense-item h4 {
+  color: #f1f5f9;
+  margin-bottom: 5px;
+}
+
+.expense-item p {
+  color: #9ca3af;
+  font-size: 14px;
+}
+
+.expense-item .amount {
+  color: #ef4444;
+  font-weight: 600;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  filter: invert(1);
+}

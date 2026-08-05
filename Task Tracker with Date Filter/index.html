@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>Task Tracker</h1>
+      <form class="form">
+        <input name="title" type="text" id="taskName" placeholder="Task Name" />
+        <input name="date" type="date" id="taskDate" />
+        <select name="status" id="status">
+          <option value="">Select Status</option>
+          <option value="Pending">Pending</option>
+          <option value="Completed">Completed</option>
+        </select>
+        <button id="addTask" type="submit">Add Task</button>
+      </form>
+      <div class="filter">
+        <select id="filter">
+          <option value="all">All</option>
+          <option value="upcoming">Upcoming</option>
+          <option value="past">Past</option>
+        </select>
+      </div>
+      <div id="taskList"></div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
